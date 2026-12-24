@@ -168,7 +168,7 @@ middle, never its end, where the reason is).
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/oparl-cli/blob/main/LICENSING.md)).
 Data: each council's server sets its own terms
 ([DATA_LICENSE.md](https://github.com/maschinenlesbar-org/oparl-cli/blob/main/DATA_LICENSE.md)).

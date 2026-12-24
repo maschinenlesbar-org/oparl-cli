@@ -746,7 +746,7 @@ npm run serve                        # http://127.0.0.1:4000/oparl-cli/
 
 ## License
 
-Dual-licensed AGPL-3.0-or-later OR commercial — see [LICENSING.md](LICENSING.md).
+Licensed under AGPL-3.0-or-later — see [LICENSING.md](LICENSING.md).
 
 ## The log on stderr
 

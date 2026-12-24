@@ -67,6 +67,5 @@ are picked up automatically.
 
 ## License
 
-[AGPL-3.0-or-later](LICENSE) © Sebastian Schürmann. See [LICENSING.md](LICENSING.md) for the
-dual-licensing / commercial option. The data belongs to each council's operator — see
+[AGPL-3.0-or-later](LICENSE) © Sebastian Schürmann. See [LICENSING.md](LICENSING.md). The data belongs to each council's operator — see
 [DATA_LICENSE.md](DATA_LICENSE.md).
