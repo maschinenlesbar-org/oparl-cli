@@ -1,0 +1,15 @@
+{
+  "repo": "oparl-cli",
+  "bin": "oparl",
+  "example": "oparl endpoints --search köln",
+  "de": {
+    "title": "Sitzungen und Vorlagen aus Gemeinderäten",
+    "by": "Kommunen mit OParl",
+    "text": "`oparl` liest Sitzungen, Tagesordnungen, Vorlagen, Gremien und Mitglieder aus Ratsinformationssystemen, die den Standard OParl unterstützen. Die Adresse einer Kommune finden Sie mit `oparl endpoints`."
+  },
+  "en": {
+    "title": "Meetings and papers of municipal councils",
+    "by": "Municipalities with OParl",
+    "text": "`oparl` reads meetings, agendas, papers, committees and members from council information systems that support the OParl standard. `oparl endpoints` finds the address of a municipality."
+  }
+}
